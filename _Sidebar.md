@@ -26,7 +26,11 @@
 * [random](#)
 
 ## Extensions
-* [myst2.ui](#)
-* [myst2.map](#)
+
+### myst2.ui
+* [Basics](#)
+
+### myst2.map
+* [Basics](#)
 
 <br>
