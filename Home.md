@@ -3,3 +3,30 @@ Welcome to the myst2 wiki!
 This page serves as this project's documentation.
 
 ---
+
+
+# Table of Contents
+
+## Introduction
+* [About myst2](#)
+* [Quick Start](#)
+
+## Classes
+* [Application](#)
+* [Screen](#)
+* [Render](#)
+* [Surface](#)
+* [KeyboardInput](#)
+* [PointerInput](#)
+* [ResourceLoader](#)
+* [Configuration](#)
+* [Tween](#)
+
+## Extra features
+* [math](#)
+* [algorithm](#)
+* [random](#)
+
+## Extensions
+* [myst2.ui](#)
+* [myst2.map](#)
