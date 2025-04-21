@@ -1,9 +1,9 @@
 <br>
 <img src="images/logo.png" height="95">
 
-## [myst2](Home)
+## myst2
 
-# Table of Contents
+# [Table of Contents](Home)
 
 ## [Introduction](Introduction)
 * [About myst2](Introduction#about-myst2)
