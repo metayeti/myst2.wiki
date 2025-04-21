@@ -1,3 +1,7 @@
+[&larr; Back to Table of Contents](Home)
+
+---
+
 # About myst2
 
 myst2 is a lightweight, highly extensible 2D HTML5 game engine for the modern web.
