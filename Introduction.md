@@ -6,13 +6,13 @@
 
 myst2 is a lightweight, highly extensible 2D HTML5 game engine for the modern web.
 
-A continuation of [myst.js](https://github.com/metayeti/myst.js) (a historical project by yours truly), it is a much improved and modernized version with a cleaner architecture, more effective API built on ES6-style classes, and easier integration into modern environments.
+A continuation of [myst.js](https://github.com/metayeti/myst.js) (a historical project by yours truly), it is a much improved and modernized version with cleaner architecture, more effective API built on ES6-style classes, and easier integration into modern environments.
 
 This is a pure `<canvas>` engine. It does not deal with any DOM element other than the provided `<canvas>` which the game is rendered to, and virtual (invisible) `<canvas>` elements used under the hood to represent drawable surfaces. If your game includes DOM elements, you will have to manage that on your own.
 
-This engine does not attempt to do anything overly fancy. Its main goals are efficiency, ease of use and providing a robust yet intuitive, class-based and extensible API. It also aims to provide a lot of useful features out of the box, such as math features and common game algorithms.
+This engine does not attempt to do anything fancy. Its main goals are to be efficient, easy to use and to provide a robust, intuitive, class-based, extensible API for making 2D HTML5 games. It aims to provide a lot of useful features out of the box.
 
-Since this is a young, fledgling library, your favorite feature may not yet be supported. Users are encouraged to extend functionality, or push a PR if your implementation is of sufficient quality so that your new feature may be enjoyed by all. Please see [CONTRIBUTING.md](https://github.com/metayeti/myst2/CONTRIBUTING.md) for more information.
+Since this is a young library, your favorite feature may not yet be supported. Users are encouraged to extend functionality, or push a PR if your implementation is of sufficient quality so that your new feature may be enjoyed by all. Please see [CONTRIBUTING.md](https://github.com/metayeti/myst2/CONTRIBUTING.md) for more information.
 
 # Quick Start
 
