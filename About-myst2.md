@@ -1,1 +1,0 @@
-myst2 is a lightweight 2D game engine for the web.
