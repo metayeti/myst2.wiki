@@ -5,7 +5,7 @@
 
 # Table of Contents
 
-## Introduction
+## [Introduction](Introduction)
 * [About myst2](Introduction#about-myst2)
 * [Quick Start](Introduction#quick-start)
 
