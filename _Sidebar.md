@@ -1,13 +1,13 @@
 <br>
 <img src="images/logo.png" height="95">
 
-# [myst2](https://github.com/metayeti/myst2/wiki)
+# [myst2](/)
 
 # Table of Contents
 
 ## Introduction
-* [About myst2](#)
-* [Quick Start](#)
+* [About myst2](/Introduction#about-myst2)
+* [Quick Start](/Introduction#quick-start)
 
 ## Classes
 * [Application](#)
