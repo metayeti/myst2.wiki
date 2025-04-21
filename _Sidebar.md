@@ -6,8 +6,8 @@
 # Table of Contents
 
 ## Introduction
-* [About myst2](/Introduction#about-myst2)
-* [Quick Start](/Introduction#quick-start)
+* [About myst2](Introduction#about-myst2)
+* [Quick Start](Introduction#quick-start)
 
 ## Classes
 * [Application](#)
