@@ -1,7 +1,7 @@
 <br>
 <img src="images/logo.png" height="95">
 
-# [myst2](/)
+# [myst2](Home)
 
 # Table of Contents
 
